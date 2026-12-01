@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-11-30T03:40:38.089Z",
-  "lastSuccessAt": "2026-11-30T03:40:38.089Z",
+  "lastRunAt": "2026-12-01T07:14:11.084Z",
+  "lastSuccessAt": "2026-12-01T07:14:11.084Z",
   "ok": true,
   "mode": "live",
-  "currentWeek": "2026-11-23",
+  "currentWeek": "2026-11-30",
   "currentWeekHasRate": true,
-  "nextWeekHasRate": true,
+  "nextWeekHasRate": false,
   "recordsAdded": [],
   "alerts": [],
   "latestEiaFigureSeen": "2026-11-23"
