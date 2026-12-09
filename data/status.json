@@ -1,14 +1,12 @@
 {
-  "lastRunAt": "2026-12-09T02:04:27.837Z",
-  "lastSuccessAt": "2026-12-09T02:04:27.837Z",
+  "lastRunAt": "2026-12-09T07:04:00.814Z",
+  "lastSuccessAt": "2026-12-09T07:04:00.814Z",
   "ok": true,
   "mode": "live",
   "currentWeek": "2026-12-07",
   "currentWeekHasRate": true,
   "nextWeekHasRate": true,
-  "recordsAdded": [
-    "2026-12-14: 2.50%"
-  ],
+  "recordsAdded": [],
   "alerts": [],
   "latestEiaFigureSeen": "2026-12-07"
 }
