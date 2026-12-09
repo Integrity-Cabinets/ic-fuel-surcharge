@@ -81,6 +81,26 @@
       "configVersion": "2023-09-18.r1",
       "recordedAt": "2026-12-02T14:05:39.351Z",
       "notes": []
+    },
+    {
+      "weekStart": "2026-12-14",
+      "displayEnd": "2026-12-18",
+      "effectiveStart": "2026-12-14T06:00:00.000Z",
+      "effectiveEnd": "2026-12-21T06:00:00.000Z",
+      "surchargePercent": "2.50",
+      "method": "auto",
+      "benchmark": {
+        "source": "U.S. Energy Information Administration (EIA), Gasoline and Diesel Fuel Update",
+        "seriesId": "EMD_EPD2D_PTE_NUS_DPG",
+        "units": "$/GAL",
+        "observationDate": "2026-12-07",
+        "priceDollarsPerGallon": "5.286",
+        "roundedForChart": "5.29",
+        "retrievedAt": "2026-12-09T02:04:27.837Z"
+      },
+      "configVersion": "2023-09-18.r1",
+      "recordedAt": "2026-12-09T02:04:27.837Z",
+      "notes": []
     }
   ]
 }
