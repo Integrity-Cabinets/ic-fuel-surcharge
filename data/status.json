@@ -1,16 +1,12 @@
 {
-  "lastRunAt": "2026-12-17T02:44:52.308Z",
-  "lastSuccessAt": "2026-12-16T23:13:28.023Z",
-  "ok": false,
+  "lastRunAt": "2026-12-17T20:44:08.345Z",
+  "lastSuccessAt": "2026-12-17T20:44:08.345Z",
+  "ok": true,
   "mode": "live",
   "currentWeek": "2026-12-14",
   "currentWeekHasRate": true,
   "nextWeekHasRate": true,
   "recordsAdded": [],
-  "alerts": [
-    {
-      "level": "error",
-      "message": "Could not get prices from EIA: EIA did not answer within 20 seconds."
-    }
-  ]
+  "alerts": [],
+  "latestEiaFigureSeen": "2026-12-14"
 }
