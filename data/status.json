@@ -1,12 +1,16 @@
 {
-  "lastRunAt": "2026-12-18T20:46:14.500Z",
+  "lastRunAt": "2026-12-19T01:37:48.131Z",
   "lastSuccessAt": "2026-12-18T20:46:14.500Z",
-  "ok": true,
+  "ok": false,
   "mode": "live",
   "currentWeek": "2026-12-14",
   "currentWeekHasRate": true,
   "nextWeekHasRate": true,
   "recordsAdded": [],
-  "alerts": [],
-  "latestEiaFigureSeen": "2026-12-14"
+  "alerts": [
+    {
+      "level": "error",
+      "message": "Could not get prices from EIA: EIA rejected the API key (HTTP 403)."
+    }
+  ]
 }
