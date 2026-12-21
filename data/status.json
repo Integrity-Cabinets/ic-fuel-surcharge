@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-12-21T01:31:07.404Z",
+  "lastRunAt": "2026-12-21T23:13:45.900Z",
   "lastSuccessAt": "2026-12-18T20:46:14.500Z",
   "ok": false,
   "mode": "live",
-  "currentWeek": "2026-12-14",
+  "currentWeek": "2026-12-21",
   "currentWeekHasRate": true,
-  "nextWeekHasRate": true,
+  "nextWeekHasRate": false,
   "recordsAdded": [],
   "alerts": [
     {
